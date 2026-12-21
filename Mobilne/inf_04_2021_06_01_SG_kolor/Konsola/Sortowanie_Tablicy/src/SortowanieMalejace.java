@@ -7,8 +7,6 @@ public class SortowanieMalejace {
         SortowanieMalejace program = new SortowanieMalejace();
         program.wczytajTablice();
         program.sortowanie();
-        int najwiekszaLiczba = program.najLiczba();
-        System.out.println("Największą liczbą jest: "+najwiekszaLiczba);
 }
     private void wczytajTablice(){
         Scanner sc = new Scanner(System.in);
@@ -18,6 +16,12 @@ public class SortowanieMalejace {
             tablica[i] = sc.nextInt();
         }
 }
+    /********************************************************
+     * nazwa funkcji: sortowanie
+     * parametry wejściowe: brak
+     * wartość zwracana: brak (sortuje tablicę malejąco i wypisuje ją)
+     * autor: TWÓJ_PESEL
+     * ****************************************************/
     private void sortowanie(){
         for(int i = 0; i < tablica.length - 1; i++){
             int maxIndex = i;
@@ -36,11 +40,12 @@ public class SortowanieMalejace {
         }
     }
     /********************************************************
-     * nazwa funkcji: sortowanie
+     * nazwa funkcji: najLiczba
      * parametry wejściowe: brak
-     * wartość zwracana: brak (sortuje tablicę malejąco i wypisuje ją)
+     * wartość zwracana: największa liczba w tablicy
      * autor: TWÓJ_PESEL
      * ****************************************************/
+
     private int najLiczba(){
         int najwiekszaLiczba = tablica[0];
         for(int i = 0; i < tablica.length; i++){
@@ -51,22 +56,4 @@ public class SortowanieMalejace {
 
         return najwiekszaLiczba;
     }
-    /********************************************************
-     * nazwa funkcji: najLiczba
-     * parametry wejściowe: brak
-     * wartość zwracana: największa liczba w tablicy
-     * autor: TWÓJ_PESEL
-     * ****************************************************/
-
 }
-
-
-// Nie wiem czy program powinien wypisywać największąLiczbę czy tylko zwracać z metody.
-// Selection Sort polega na założeniu, że element o indeksie i
-// jest największy w nieposortowanej części tablicy.
-// Następnie sprawdzamy kolejne elementy.
-// Jeśli znajdziemy większy element, zapamiętujemy jego indeks,
-// ale nie wykonujemy jeszcze zamiany.
-// Po sprawdzeniu całej nieposortowanej części tablicy
-// zamieniamy największy znaleziony element z elementem o indeksie i.
-// Powtarzamy operację dla kolejnych indeksów.
